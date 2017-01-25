@@ -1,5 +1,10 @@
 **### Question2:**
+
+
 Answer:
+
+
+
 The two directories created in a local GitHub and synched it with remote repository having Odd Man Out problem.
 
 
@@ -8,7 +13,15 @@ The two directories created in a local GitHub and synched it with remote reposit
 
 
 
-**### Question:**
+**### Question3:**
+
+
+
 Answer:
+
+
 By using ZenHub Tool a board is created having iterations and issues
+
+
+![Board](https://github.com/SidrahJunaid/BigData/blob/master/Lab1/Documentation/Board.PNG)
 
