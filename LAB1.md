@@ -1,4 +1,4 @@
-**### Question2:**
+Question2:**
 
 
 Answer:
@@ -28,5 +28,8 @@ By using ZenHub Tool a board is created having iterations and issues
 
 BurnDown Charts:
 
+![BurnDownChart1](https://github.com/SidrahJunaid/BigData/blob/master/Lab1/Documentation/Burndownchart1.PNG )
 
+![BurnDownChart2](https://github.com/SidrahJunaid/BigData/blob/master/Lab1/Documentation/burndownchart2.PNG )
+![BurnDownChart3](https://github.com/SidrahJunaid/BigData/blob/master/Lab1/Documentation/burndownchart3.PNG )
 
