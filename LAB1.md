@@ -23,5 +23,10 @@ Answer:
 By using ZenHub Tool a board is created having iterations and issues
 
 
-![Board](https://github.com/SidrahJunaid/BigData/blob/master/Lab1/Documentation/Board.PNG)
+![ZenHub Board](https://github.com/SidrahJunaid/BigData/blob/master/Lab1/Documentation/Board.PNG)
+
+
+BurnDown Charts:
+
+
 
