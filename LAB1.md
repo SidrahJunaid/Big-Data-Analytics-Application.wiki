@@ -33,3 +33,8 @@ BurnDown Charts:
 ![BurnDownChart2](https://github.com/SidrahJunaid/BigData/blob/master/Lab1/Documentation/burndownchart2.PNG )
 ![BurnDownChart3](https://github.com/SidrahJunaid/BigData/blob/master/Lab1/Documentation/burndownchart3.PNG )
 
+Final Report
+
+
+[Report](https://github.com/SidrahJunaid/BigData/blob/master/Lab1/Documentation/lab1%20Report.pdf)
+
