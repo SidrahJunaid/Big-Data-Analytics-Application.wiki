@@ -52,3 +52,10 @@ Write the elements of the input file as a text file (or set of text files) in a 
 
  INPUT:
 
+![Input File](https://github.com/SidrahJunaid/BigData/blob/master/LAb2/Documentation/Lab23.PNG)
+
+
+OUTPUT:
+
+
+
