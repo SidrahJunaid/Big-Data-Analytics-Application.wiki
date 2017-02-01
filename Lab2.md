@@ -58,4 +58,5 @@ Write the elements of the input file as a text file (or set of text files) in a 
 OUTPUT:
 
 
+![Output file 1](https://github.com/SidrahJunaid/BigData/blob/master/LAb2/Documentation/lab21.PNG)
 
