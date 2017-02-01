@@ -1,18 +1,19 @@
 **Name:Sidrah Junaid**
+
 **Class ID:15**
 
 
 
-1.	Spark Programming:  
-Write a spark program with an interesting use case using text data as the input and program should have at least Two Spark Transformations and Two Spark Actions.  
- Present your use case in map reduce paradigm as shown below (for word count).
+1.	**Spark Programming:  **
+**Write a spark program with an interesting use case using text data as the input and program should have at least Two Spark Transformations and Two Spark Actions.  **
+ **Present your use case in map reduce paradigm as shown below (for word count).**
 
- USECASE:
+**##  USECASE:**
 
 
 ![usecase](https://github.com/SidrahJunaid/BigData/blob/master/LAb2/Documentation/Capture.PNG)
 
-USE CASE IMPLEMENTATION:
+**## USE CASE IMPLEMENTATION:**
 
 
 The implemented use case shows the word having length of nine alphabets from the text present in input file.
@@ -24,44 +25,44 @@ The implemented use case shows the word having length of nine alphabets from the
 
 
 
-TRANSFORMATIONS:
+**## TRANSFORMATIONS:**
 
 
 
-1.Flat map:
+**## 1.Flat map:**
 
 
 Each line in the input file will be checked and split based on whitespaces and punctuation mark.
 
-2.Distinct:
+**## 2.Distinct:**
 
 
 Here we select distinct words to avoid repetition.
 
- 3.Filter:
+**##  3.Filter:**
 
 
 Here filter is applied so the words only having length 9 will be saved in main_filter.
 
- Actions:
+ **## Actions:**
 
- 1.Collect:
+ **## 1.Collect:**
 
 
 Return all the elements of the input file as an array at the driver program.
 
- 2.saveAsTextFile:
+ **## 2.saveAsTextFile:**
 
 
 Write the elements of the input file as a text file (or set of text files) in a given directory in the local filesystem
 
 
- INPUT:
+**##  INPUT:**
 
 ![Input File](https://github.com/SidrahJunaid/BigData/blob/master/LAb2/Documentation/Lab23.PNG)
 
 
-OUTPUT:
+**## OUTPUT:**
 
 
 ![Output file 1](https://github.com/SidrahJunaid/BigData/blob/master/LAb2/Documentation/lab21.PNG)
@@ -70,7 +71,7 @@ OUTPUT:
 
 ![output2](https://github.com/SidrahJunaid/BigData/blob/master/LAb2/Documentation/lab22.PNG)
 
-Final Report:
+**## Final Report:**
 
 [https://github.com/SidrahJunaid/BigData/blob/master/LAb2/Documentation/LabReport.pdf](Final Report)
 
