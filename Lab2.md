@@ -66,8 +66,11 @@ OUTPUT:
 
 ![Output file 1](https://github.com/SidrahJunaid/BigData/blob/master/LAb2/Documentation/lab21.PNG)
 
+
+
 ![output2](https://github.com/SidrahJunaid/BigData/blob/master/LAb2/Documentation/lab22.PNG)
 
 Final Report:
 
+[https://github.com/SidrahJunaid/BigData/blob/master/LAb2/Documentation/LabReport.pdf](Final Report)
 
