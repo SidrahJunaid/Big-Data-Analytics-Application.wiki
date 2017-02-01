@@ -3,6 +3,9 @@ Class ID:15
 
  USECASE:
 
+
+![usecase](https://github.com/SidrahJunaid/BigData/blob/master/LAb2/Documentation/Capture.PNG)
+
 USE CASE IMPLEMENTATION:
 
 
@@ -47,4 +50,5 @@ Return all the elements of the input file as an array at the driver program.
 Write the elements of the input file as a text file (or set of text files) in a given directory in the local filesystem
 
 
- 
+ INPUT:
+
