@@ -43,4 +43,15 @@ K-Mean Clustering Output
 
 Key Frames: 
 
+![KeyFrames](https://github.com/SidrahJunaid/BigData/blob/master/Lab3/Documentation/Key%20frames.PNG)
 
+![Summary](https://github.com/SidrahJunaid/BigData/blob/master/Lab3/Source/Clarifai/summary.txt)
+Image Annotation:
+
+
+![Image Annotation](https://github.com/SidrahJunaid/BigData/blob/master/Lab3/Documentation/Image_annotataion.PNG)
+
+Output Image:
+![Output](https://github.com/SidrahJunaid/BigData/blob/master/Lab3/Documentation/output_image.PNG)
+
+Summary
