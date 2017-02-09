@@ -10,3 +10,14 @@ Write a spark program for the following Machine Learning Tasks.   1. Implement t
 
  Linear Regression Input 
 
+
+
+![Linear Regression Input](https://github.com/SidrahJunaid/BigData/blob/master/Lab3/Documentation/LinearRegression_Input.PNG)
+
+
+
+![Linear Regression Output](https://github.com/SidrahJunaid/BigData/blob/master/Lab3/Documentation/LinearRegression_Output.PNG)
+
+
+
+Implement K-Means clustering for the clusters of the chimpanzee’s activities. Define your own data sets. Same dataset used for K-Mean Clustering K-Mean Clustering Input 
