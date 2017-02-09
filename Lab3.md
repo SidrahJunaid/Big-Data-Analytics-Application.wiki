@@ -55,3 +55,5 @@ Output Image:
 ![Output](https://github.com/SidrahJunaid/BigData/blob/master/Lab3/Documentation/output_image.PNG)
 
 Summary
+
+[Summary](https://github.com/SidrahJunaid/BigData/blob/master/Lab3/Source/Clarifai/summary.txt)
