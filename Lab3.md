@@ -20,4 +20,10 @@ Write a spark program for the following Machine Learning Tasks.   1. Implement t
 
 
 
-Implement K-Means clustering for the clusters of the chimpanzee’s activities. Define your own data sets. Same dataset used for K-Mean Clustering K-Mean Clustering Input 
+Implement K-Means clustering for the clusters of the chimpanzee’s activities. Define your own data sets. 
+
+Same dataset used for K-Mean Clustering 
+
+K-Mean Clustering Input 
+
+
