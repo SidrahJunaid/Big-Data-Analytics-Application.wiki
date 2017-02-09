@@ -26,4 +26,21 @@ Same dataset used for K-Mean Clustering
 
 K-Mean Clustering Input 
 
+![Cluster](https://github.com/SidrahJunaid/BigData/blob/master/Lab3/Documentation/Kmean_clustering_Data.PNG)
+
+
+K-Mean Clustering Output
+
+![Output _Clustering](https://github.com/SidrahJunaid/BigData/blob/master/Lab3/Documentation/K-Mean_Clustering_Output.PNG)
+
+
+
+2Video Annotation
+
+
+ First the video sample1.mkv is provided is provided into the program and then the key frame is detected using KeyFrameDetection.java and then the frames is annotated by using imageannotation.java and then the summary was collected in text file. 
+
+
+Key Frames: 
+
 
