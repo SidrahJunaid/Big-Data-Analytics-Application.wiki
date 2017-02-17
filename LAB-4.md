@@ -27,8 +27,7 @@ The dataset is split into 70% of Training data and 30% of test data.
 
 ![Result](https://github.com/SidrahJunaid/BigData/blob/master/Lab4/Documentation/Result1.PNG)
 ### Confusion Matrix:
-
-![https://github.com/SidrahJunaid/BigData/blob/master/Lab4/Documentation/Confusion%20Matrix.PNG](Confusion Matrix)
+![Confusion Matrix](https://github.com/SidrahJunaid/BigData/blob/master/Lab4/Documentation/Confusion%20Matrix.PNG)
 ### Accuracy of Model is 23.07%
 
 ### Error Rate:
