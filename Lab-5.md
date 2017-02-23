@@ -49,8 +49,7 @@ The model designed in Question 1 used for creating Web application
 
 
 Used superstatic to run static pages
-https://github.com/SidrahJunaid/BigData/blob/master/Lab5/Documenatation/server%20start.PNG
-
+![d](https://github.com/SidrahJunaid/BigData/blob/master/Lab5/Documenatation/server% 20start.PNG)
 ### Accurate Predictions:
 ![correct](https://github.com/SidrahJunaid/BigData/blob/master/Lab5/Documenatation/Correct%20Classificaton.PNG)
 
