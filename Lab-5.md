@@ -42,7 +42,7 @@ Accuracy of the model is 0.5 or 50%
 
 
 ### Question#2:
-Client Application using Spark API Write a client application using the Spark API to connecting between Spark and your client. Your client can be either Web application or Android application. Refer to Tutorial 5 Spark API tutorial. 
+### Client Application using Spark API Write a client application using the Spark API to connecting between Spark and your client. Your client can be either Web application or Android application. Refer to Tutorial 5 Spark API tutorial. 
 
 The model designed in Question 1 used for creating Web application
 ![webapp](https://github.com/SidrahJunaid/BigData/blob/master/Lab5/Documenatation/webapplication.PNG)
@@ -61,8 +61,8 @@ Used superstatic to run static pages
 ![IC](https://github.com/SidrahJunaid/BigData/blob/master/Lab5/Documenatation/Incorrect%20Classification.PNG)
 
 
-Question#3:
-Build a simple application to have a conversion using Google Conversation Actions API about the summary you had generated about your video. Refer to Tutorial 5 Conversion Actions API tutorial. 
+### Question#3:
+### Build a simple application to have a conversion using Google Conversation Actions API about the summary you had generated about your video. Refer to Tutorial 5 Conversion Actions API tutorial. 
 
 In this tutorial I summarize the information of video collected in tutorial 3
 
