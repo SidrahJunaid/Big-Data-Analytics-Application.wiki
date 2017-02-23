@@ -49,7 +49,7 @@ The model designed in Question 1 used for creating Web application
 
 
 Used superstatic to run static pages
-![d](https://github.com/SidrahJunaid/BigData/blob/master/Lab5/Documenatation/server% 20start.PNG)
+![d](https://github.com/SidrahJunaid/BigData/blob/master/Lab5/Documenatation/server%20start.PNG)
 ### Accurate Predictions:
 ![correct](https://github.com/SidrahJunaid/BigData/blob/master/Lab5/Documenatation/Correct%20Classificaton.PNG)
 
@@ -81,8 +81,7 @@ This is the procedure to deploy war file of application on Heroku
 ![intent](https://github.com/SidrahJunaid/BigData/blob/master/Lab5/Documenatation/intent.PNG)
 
 JSON:
-![json](https://github.com/SidrahJunaid/BigData/blob/master/Lab5/Documenatation/Video%20Summary.json)
-
+[https://github.com/SidrahJunaid/BigData/blob/master/Lab5/Documenatation/Video%20Summary.json](intent JSON)
 
 ### Entity:
 ![](https://github.com/SidrahJunaid/BigData/blob/master/Lab5/Documenatation/entity.PNG)
