@@ -8,20 +8,23 @@ The selected dataset contain data points related to Number of Hours Student Stud
 ![dataset](https://github.com/SidrahJunaid/BigData/blob/master/Lab7/Documentation/data.PNG)
 
 ### Training Cost:
-Training cost of the model is 65.25
+Training cost of the model is 69.06
 
 ### Slope (W):
-Slope of the model is 1.49
+Slope of the model is 1.56
 
 ### Intercept (b):
-Intercept of the model is 3.81
+Intercept of the model is 0.84
 
-### Mean Squared Error: 
-Mean Squared Error is 130.5
+### Testing Cost:
+Testing cost of model is 67.74
+
+### Absolute Mean Squared Error: 
+Mean Squared Error is 1.32
 
 Attached is the screenshot of above-mentioned results:
 
-![output](https://github.com/SidrahJunaid/BigData/blob/master/Lab7/Documentation/output.PNG)
+![output2](https://github.com/SidrahJunaid/BigData/blob/master/Lab7/output2.PNG)
 
 
 ### b.Plot training cost using Matplotlib in python.### 
