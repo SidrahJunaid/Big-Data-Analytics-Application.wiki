@@ -42,13 +42,18 @@ Training Accuracy,Validation accuracy and Cross-entropy of steps
 ![confusion matrix](https://github.com/SidrahJunaid/BigData/blob/master/Lab10/Documentation/confusion_matrix.PNG)
 
 2.Develop a Web-based Application for Visual Question Answering that is relevant to your own project including the following features
-a.Web application for Visual Question answering 
+a.Web application for Visual Question answering
+
+ 
 The dataset contains images of different types of vehicles like motorbike, truck,cycle.
 ![image1](https://github.com/SidrahJunaid/BigData/blob/master/Lab10/Documentation/Sid1.JPG)
 ![imag2](https://github.com/SidrahJunaid/BigData/blob/master/Lab10/Documentation/Sid2.JPG)
 ![image3](https://github.com/SidrahJunaid/BigData/blob/master/Lab10/Documentation/Sid3.JPG)
 b.Connect the web application to TensorFlow API
 ### Tensorflow activation and connection of Web app to Tensorflow API
+
 ![dldld](https://github.com/SidrahJunaid/BigData/blob/master/Lab10/Documentation/tensorflow_activation.PNG)
+Score:
+![score](https://github.com/SidrahJunaid/BigData/blob/master/Lab10/Documentation/image3.PNG)
 
 
